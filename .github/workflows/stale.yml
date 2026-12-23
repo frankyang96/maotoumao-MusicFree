@@ -2,9 +2,6 @@ name: Mark and close stale issues
 
 # 与 MusicFreeDesktop 仓库的同名工作流保持一致。
 on:
-  schedule:
-    # 每天 01:30 UTC 运行一次 | Runs daily at 01:30 UTC
-    - cron: '30 1 * * *'
   workflow_dispatch:
 
 permissions:
