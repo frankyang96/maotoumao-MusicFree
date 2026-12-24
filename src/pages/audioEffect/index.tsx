@@ -10,9 +10,11 @@ import { Loading } from '@/components/ui/Loading';
 import { Tabs } from '@/components/ui/Tabs';
 import { useAudioEffectAvailable, useEngineStatus } from '@/core/audioEffect';
 import { useHasCurrentMusic } from '@/core/player';
+import { layout, space } from '@/design';
 import { useBackAction } from '@/hooks/useBackAction';
 import { useContentColumn } from '@/hooks/useContentColumn';
 import { useT } from '@/i18n';
+import { CastLatencyNotice } from '@/widgets/cast/CastLatencyNotice';
 import { MusicBar } from '@/widgets/MusicBar';
 
 import { EffectSection } from './components/EffectSection';
@@ -30,7 +32,7 @@ type AudioEffectParams = { tab?: AudioEffectTab };
 
 /**
  * 音效设置页：三个 tab（均衡器 / 音效 / 音效包）+ 底部 MusicBar，全局即时生效
- * 没有总开关：均衡选「原声」、音效选「无」即关闭（直通）
+ * 没有总开关：均衡选「原声」、音效选「无」、音量提升归 0 即关闭（直通）
  * 顶栏右侧「导出当前预设」：均衡器 tab 导出当前均衡，音效 tab 导出当前音效（选「无」时不显示），音效包 tab 不显示
  * tab 首次切到才挂载、之后常驻、只显示当前那个：切 tab 不丢状态
  * 不可用（不支持的设备 / 非官方安装包 / 缺音效组件）时只给标题和一条说明；引擎还在探测时给加载态
@@ -95,6 +97,7 @@ export default function AudioEffectScreen() {
                     <Loading variant="fullscreen" />
                 ) : (
                     <PaperPane width="reading">
+                        <CastLatencyNotice withIcon style={styles.castNotice} />
                         <Tabs
                             items={tabs}
                             value={tab}
@@ -157,6 +160,10 @@ export default function AudioEffectScreen() {
 }
 
 const styles = StyleSheet.create({
+    castNotice: {
+        paddingHorizontal: layout.screenGutter,
+        paddingVertical: space.sm,
+    },
     body: {
         flex: 1,
     },

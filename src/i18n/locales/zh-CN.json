@@ -25,6 +25,7 @@
         "retry": "重试",
         "back": "返回",
         "managePlugins": "管理插件",
+        "openSettings": "去设置",
         "countUnit": {
             "thousand": "{value}千",
             "tenThousand": "{value}万",
@@ -158,7 +159,7 @@
         "operationFailed": "操作失败",
         "playback": {
             "invalidItem": "无法播放此歌曲",
-            "cellularBlocked": "已关闭移动网络播放",
+            "cellularBlocked": "已关闭移动网络播放，可在设置中开启",
             "localFileUnavailable": "无法播放。若找不到文件，可在「本地音乐」重新扫描。也可能是格式不支持或文件损坏。"
         },
         "download": {
@@ -320,9 +321,11 @@
             "bottom": "底部"
         },
         "positionFine": "纵向微调",
+        "positionX": "横向位置",
         "fontSize": "字号",
         "textColor": "文字颜色",
-        "backgroundOpacity": "背景透明度"
+        "backgroundOpacity": "背景透明度",
+        "textShadow": "文字阴影"
     },
     "playbackNotification": {
         "favorite": "收藏",
@@ -482,8 +485,12 @@
     },
     "currentEffectBar": {
         "noneTitle": "无附加音效",
-        "noneHint": "仅应用均衡器设置。",
         "adjust": "调节"
+    },
+    "volumeBoostRow": {
+        "title": "音量提升",
+        "hint": "音量小的歌更响，原本就响的变化不大",
+        "summary": "音量 {value}"
     },
     "audioEffectQuickPanel": {
         "equalizer": "均衡器",
@@ -682,10 +689,10 @@
         "commentUnsupported": "当前插件不支持评论",
         "actions": {
             "favorite": "收藏",
-            "favorited": "已收藏",
             "addToPlaylist": "添加到歌单",
             "playNext": "下一首播放",
             "addToQueue": "加入播放队列",
+            "addToQueueShort": "加入队列",
             "viewComment": "查看评论",
             "searchLyric": "搜索歌词",
             "editLyric": "编辑歌词",
@@ -725,7 +732,6 @@
             "denied": "需要写入权限才能删除文件"
         },
         "a11y": {
-            "unfavorite": "取消收藏",
             "copyHint": "点按两次即可复制"
         }
     },
@@ -1781,7 +1787,10 @@
                 "system": "跟随系统（白底 / 深色底）",
                 "cover": "封面取色并压暗（无封面时用深色）"
             },
-            "saveFailed": "背景风格保存失败"
+            "backgroundOpacity": "背景不透明度",
+            "backgroundOpacityHint": "封面方块不受影响",
+            "saveFailed": "背景风格保存失败",
+            "opacitySaveFailed": "背景不透明度保存失败"
         },
         "plugin": {
             "section": "插件",
@@ -1818,6 +1827,50 @@
             "storageHint": "扫描设备中本地音乐时需要此权限",
             "overlay": "显示在其他应用上层",
             "overlayHint": "显示悬浮歌词需要此权限"
+        }
+    },
+    "castPanel": {
+        "title": "投放到设备",
+        "experimental": "实验性",
+        "local": "本机",
+        "lastUsed": "上次使用",
+        "searching": "正在搜索…",
+        "connecting": "正在连接…",
+        "cancel": "取消",
+        "casting": "正在投放",
+        "connected": "已连接",
+        "disconnect": "断开",
+        "retry": "重试",
+        "empty": "没有找到可投放的设备",
+        "rescan": "重新搜索",
+        "help": "找不到设备？",
+        "tips": {
+            "sameWifi": "确认手机和设备连的是同一个 Wi-Fi",
+            "apIsolation": "关掉路由器的 AP 隔离和访客网络",
+            "vpn": "关掉手机上的 VPN",
+            "enableDlna": "在电视或音箱上打开 DLNA 或投屏接收功能"
+        },
+        "exportDiagnostics": "导出诊断",
+        "noLan": "手机连上 Wi-Fi 后，才能投放到同一网络里的电视或音箱。",
+        "a11y": {
+            "volume": "投放设备音量",
+            "deviceRow": "投放到 {name}"
+        }
+    },
+    "cast": {
+        "entry": "投放到设备",
+        "playingOn": "正在 {name} 上播放",
+        "manage": "正在 {name} 上播放，点按管理投放",
+        "latencyNotice": "投放时，调整音效后约 {seconds} 秒生效",
+        "failed": "没能投放到「{name}」：{reason}。",
+        "ended": "「{name}」已断开：{reason}。",
+        "reason": {
+            "NO_FETCH": "设备没有开始播放。可能不支持这种投放方式，也可能是手机开了 VPN",
+            "STOPPED_BY_DEVICE": "设备主动停止了播放",
+            "UNREACHABLE": "设备没有响应",
+            "UNSUPPORTED": "设备不支持这种音频",
+            "LAN_LOST": "Wi-Fi 已断开",
+            "NOT_READY": "播放器还没准备好，请稍后再试"
         }
     }
 }

@@ -25,6 +25,7 @@
         "retry": "重試",
         "back": "返回",
         "managePlugins": "管理插件",
+        "openSettings": "去設定",
         "countUnit": {
             "thousand": "{value}千",
             "tenThousand": "{value}萬",
@@ -158,7 +159,7 @@
         "operationFailed": "操作失敗",
         "playback": {
             "invalidItem": "無法播放此歌曲",
-            "cellularBlocked": "已關閉行動網路播放",
+            "cellularBlocked": "已關閉行動網路播放，可在設定中開啟",
             "localFileUnavailable": "無法播放。若找不到檔案，可在「本機音樂」重新掃描。也可能是格式不支援或檔案損毀。"
         },
         "download": {
@@ -320,9 +321,11 @@
             "bottom": "底部"
         },
         "positionFine": "縱向微調",
+        "positionX": "橫向位置",
         "fontSize": "字級",
         "textColor": "文字顏色",
-        "backgroundOpacity": "背景透明度"
+        "backgroundOpacity": "背景透明度",
+        "textShadow": "文字陰影"
     },
     "playbackNotification": {
         "favorite": "收藏",
@@ -482,8 +485,12 @@
     },
     "currentEffectBar": {
         "noneTitle": "無附加音效",
-        "noneHint": "僅套用等化器設定。",
         "adjust": "調整"
+    },
+    "volumeBoostRow": {
+        "title": "音量提升",
+        "hint": "小聲的歌會變大聲，原本就大聲的差別不大",
+        "summary": "音量 {value}"
     },
     "audioEffectQuickPanel": {
         "equalizer": "等化器",
@@ -682,10 +689,10 @@
         "commentUnsupported": "目前插件不支援評論",
         "actions": {
             "favorite": "收藏",
-            "favorited": "已收藏",
             "addToPlaylist": "新增至歌單",
             "playNext": "下一首播放",
             "addToQueue": "加入播放佇列",
+            "addToQueueShort": "加入佇列",
             "viewComment": "查看評論",
             "searchLyric": "搜尋歌詞",
             "editLyric": "編輯歌詞",
@@ -725,7 +732,6 @@
             "denied": "需要寫入權限才能刪除檔案"
         },
         "a11y": {
-            "unfavorite": "取消收藏",
             "copyHint": "點兩下即可複製"
         }
     },
@@ -1781,7 +1787,10 @@
                 "system": "跟隨系統（白底 / 深色底）",
                 "cover": "封面取色並調暗（無封面時用深色）"
             },
-            "saveFailed": "背景風格儲存失敗"
+            "backgroundOpacity": "背景不透明度",
+            "backgroundOpacityHint": "封面方塊不受影響",
+            "saveFailed": "背景風格儲存失敗",
+            "opacitySaveFailed": "背景不透明度儲存失敗"
         },
         "plugin": {
             "section": "插件",
@@ -1818,6 +1827,50 @@
             "storageHint": "掃描裝置中本機音樂時需要此權限",
             "overlay": "顯示在其他應用程式上層",
             "overlayHint": "顯示懸浮歌詞需要此權限"
+        }
+    },
+    "castPanel": {
+        "title": "投放到裝置",
+        "experimental": "實驗性",
+        "local": "本機",
+        "lastUsed": "上次使用",
+        "searching": "正在搜尋…",
+        "connecting": "正在連線…",
+        "cancel": "取消",
+        "casting": "正在投放",
+        "connected": "已連線",
+        "disconnect": "中斷連線",
+        "retry": "重試",
+        "empty": "找不到可投放的裝置",
+        "rescan": "重新搜尋",
+        "help": "找不到裝置？",
+        "tips": {
+            "sameWifi": "確認手機和裝置連上同一個 Wi-Fi",
+            "apIsolation": "關閉路由器的 AP 隔離和訪客網路",
+            "vpn": "關閉手機上的 VPN",
+            "enableDlna": "在電視或喇叭上開啟 DLNA 或投放接收功能"
+        },
+        "exportDiagnostics": "匯出診斷資料",
+        "noLan": "手機連上 Wi-Fi 後，才能投放到同一個網路上的電視或喇叭。",
+        "a11y": {
+            "volume": "投放裝置音量",
+            "deviceRow": "投放到 {name}"
+        }
+    },
+    "cast": {
+        "entry": "投放到裝置",
+        "playingOn": "正在 {name} 上播放",
+        "manage": "正在 {name} 上播放，點一下管理投放",
+        "latencyNotice": "投放時，調整音效後約 {seconds} 秒生效",
+        "failed": "無法投放到「{name}」：{reason}。",
+        "ended": "「{name}」已中斷連線：{reason}。",
+        "reason": {
+            "NO_FETCH": "裝置沒有開始播放。可能不支援這種投放方式，也可能是手機開啟了 VPN",
+            "STOPPED_BY_DEVICE": "裝置主動停止了播放",
+            "UNREACHABLE": "裝置沒有回應",
+            "UNSUPPORTED": "裝置不支援這種音訊",
+            "LAN_LOST": "Wi-Fi 連線已中斷",
+            "NOT_READY": "播放器還沒準備好，請稍後再試"
         }
     }
 }

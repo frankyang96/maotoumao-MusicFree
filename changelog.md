@@ -8,10 +8,49 @@
 
 ### 新增
 
+- 支持关闭状态栏歌词的文字阴影（#783）
+- 支持调整状态栏歌词的横向位置（#783）
+- 支持状态栏歌词自动避开前置摄像头挖孔（#783）
+- 支持在音效设置里调高音量（仅 Android）（#780）
+- 支持调整桌面小部件的背景不透明度（#788）
+
+### 变更
+
+- 优化了关闭移动网络播放后的提示，可以直接跳到设置开启（#784）
+- 调整了桌面小部件的播放键和进度条配色、封面布局和歌词样式（#788）
+
+### 修复
+
+- 修复暂停时调整均衡器或音效，继续播放后听到的效果和设置不符的问题
+- 修复按住音效参数的滑块不动再松手，数值跳回旧值的问题
+
+### Added
+
+- Option to turn off the text shadow for status bar lyrics (#783)
+- Adjustable horizontal position for status bar lyrics (#783)
+- Status bar lyrics now skip around the front camera cutout (#783)
+- You can now boost the volume in Sound Effects (Android only) (#780)
+- Adjustable background opacity for home screen widgets (#788)
+
+### Changed
+
+- Clearer message when mobile data playback is off, with a button to open Settings (#784)
+- Updated play button and progress bar colors, cover layout and lyric styling in home screen widgets (#788)
+
+### Fixed
+
+- Playback could resume with the wrong EQ or effects after changes made while paused
+- Effect sliders could jump back to an old value when released after a long press
+
+## [1.0.2] - 2026-12-20
+
+### 新增
+
 - 新增自研 DSP 音效引擎（仅 Android），从播放设置或播放页进入
 - 支持 10 段均衡器（12 种预设）和 11 种可调的内置音效
 - 支持导入、导出和分享音效包，可从文件或链接导入，也支持 APO 参数和 WAV
 - 支持在 CarWith、Jovi InCar 车机上滚动显示整首歌词（#742）
+- 支持投放到 DLNA 电视或音箱，保留音效和倍速（仅 Android，实验性）
 
 ### 变更
 
@@ -21,6 +60,8 @@
 - 调整了音译歌词按钮的图标
 - 调整 Android 版本号规则，Obtainium 等更新工具能识别新版本了（#749）
 - 调整了 Android 桌面歌词卡的显示时机，只在应用退到后台时显示（#712）
+- 优化了迷你播放条的切歌动画，左右滑动时能看到上一首或下一首的封面和歌名
+- 调整歌曲「更多」菜单的布局，常用操作排在前面
 
 ### 修复
 
@@ -52,6 +93,7 @@
 - 10-band EQ with 12 presets, plus 11 adjustable built-in effects
 - Import, export, and share effect packs from files or links, including Equalizer APO files and WAVs
 - Full scrolling lyrics on CarWith and Jovi InCar car displays (#742)
+- Cast to DLNA TVs or speakers on the same Wi-Fi, keeping effects and speed (Android, experimental)
 
 ### Changed
 
@@ -61,6 +103,8 @@
 - New icon for the romanization lyrics button
 - Obtainium and similar update tools can now detect new Android versions (#749)
 - On Android, the desktop lyrics card now appears only when MusicFree is in the background (#712)
+- Swiping the mini player now reveals the cover and title of the previous or next song
+- Reorganized the song "More" menu so common actions come first
 
 ### Fixed
 
